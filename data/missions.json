@@ -1,23 +1,9 @@
 [
   {
-    "id": "mission-2",
-    "name": "Mars Horizon",
+    "id": "bb439d1d-f0a3-4cfe-ba5c-211f551feb4e",
+    "name": "MarsOne",
     "destination": "Mars",
     "status": "planned",
-    "progress": 0
-  },
-  {
-    "id": "mission-3",
-    "name": "Lunar Gateway",
-    "destination": "Moon Orbit",
-    "status": "completed",
-    "progress": 100
-  },
-  {
-    "id": "3a545c6c-6704-47f3-9fd6-253800b804d2",
-    "name": "Step IT 1",
-    "destination": "Venera",
-    "status": "active",
-    "progress": 98
+    "progress": 40
   }
 ]
